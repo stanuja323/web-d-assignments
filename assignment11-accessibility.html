@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 11: Accessibility</title>
+</head>
+<body>
+
+    <!-- 1. Skip link -->
+    <a href="#main-content">Skip to main content</a>
+
+    <!-- 2. Navigation links -->
+    <nav aria-label="Main navigation">
+        <a href="#">Home</a>
+        <a href="#">Help</a>
+    </nav>
+
+    <main id="main-content">
+        <h1>Accessible Page</h1>
+
+        <!-- 4. Image with descriptive alt text + ARIA-labeled close button -->
+        <p>
+            <img src="banner.png" alt="College welcome banner" width="220" height="22">
+            <button type="button" aria-label="Close banner">X</button>
+        </p>
+        <p>
+            <label for="search-input">Search:</label>
+            <input type="text" id="search-input" name="search" aria-label="Search site">
+        </p>
+    </main>
+
+</body>
+</html>
